@@ -1,0 +1,140 @@
+/* ---------- GLOBAL ---------- */
+body {
+  font-family: 'Poppins', sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: linear-gradient(135deg, #5d81f0, #8d67e8);
+  margin: 0;
+}
+
+.quiz-container {
+  width: 380px;
+}
+
+.card {
+  background: #ffffffdd;
+  padding: 30px 35px;
+  border-radius: 16px;
+  width: 100%;
+  text-align: center;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.2);
+}
+
+h1, h2 {
+  margin-bottom: 20px;
+  color: #333;
+}
+
+/* ---------- INPUT GROUP ---------- */
+.input-group {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 18px;
+  text-align: left;
+}
+
+label {
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 6px;
+}
+
+select {
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #bbb;
+  font-size: 14px;
+  outline: none;
+}
+
+/* ---------- BUTTON ---------- */
+.btn, button {
+  padding: 12px 0;
+  width: 100%;
+  border: none;
+  border-radius: 10px;
+  background-color: #5d81f0;
+  color: white;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.btn:hover, button:hover {
+  background-color: #4a6de0;
+}
+
+.hidden { display: none; }
+
+/* ---------- QUIZ AREA ---------- */
+#quiz-screen {
+  width: 100%;
+  text-align: center;
+}
+
+#question {
+  font-size: 18px;
+  font-weight: bold;
+  margin: 20px 0;
+  color: #fff;
+}
+
+#options button {
+  width: 100%;
+  margin: 10px 0;
+  background: #ffffffdd;
+  color: #333;
+  border-radius: 10px;
+  padding: 12px;
+  border: none;
+  font-weight: 600;
+  transition: 0.2s;
+}
+
+#options button:hover {
+  background: #e4e4e4;
+}
+
+#progress {
+  margin-bottom: 15px;
+  font-weight: 600;
+  color: #fff;
+}
+
+/* ---------- PROGRESS BAR ---------- */
+#progress-bar-container {
+  width: 100%;
+  height: 10px;
+  background: #ffffff55;
+  border-radius: 5px;
+  margin-bottom: 15px;
+  overflow: hidden;
+}
+
+#progress-bar {
+  height: 100%;
+  width: 0%;
+  background: #4ade80;
+  transition: width 0.4s ease;
+}
+
+/* ---------- RESULT SCREEN ---------- */
+#result-screen {
+  width: 100%;
+  text-align: center;
+}
+
+#result-screen h2 {
+  color: #fff;
+}
+
+#feedback {
+  margin: 10px 0 20px 0;
+  font-size: 16px;
+  color: #fff;
+}
+
+

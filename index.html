@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quiz App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="quiz-container">
+
+    <!-- START SCREEN -->
+    <div id="start-screen" class="card">
+      <h1>Welcome to the Quiz App!</h1>
+
+      <div class="input-group">
+        <label>Choose Category:</label>
+        <select id="category">
+          <option value="webdev">Web Development</option>
+          <option value="math">Math</option>
+          <option value="gk">General Knowledge</option>
+        </select>
+      </div>
+
+      <div class="input-group">
+        <label>Difficulty:</label>
+        <select id="difficulty">
+          <option value="easy">Easy</option>
+          <option value="medium">Medium</option>
+          <option value="hard">Hard</option>
+        </select>
+      </div>
+
+      <button id="start-btn" class="btn">Start Quiz</button>
+    </div>
+
+    <!-- QUIZ SCREEN -->
+    <div id="quiz-screen" class="hidden">
+
+      <div id="progress-bar-container">
+        <div id="progress-bar"></div>
+      </div>
+
+      <div id="progress"></div>
+      <div id="question"></div>
+      <div id="options"></div>
+      <button id="next-btn" class="hidden btn">Next</button>
+    </div>
+
+    <!-- RESULT SCREEN -->
+    <div id="result-screen" class="hidden">
+      <h2>Your Score: <span id="score"></span></h2>
+      <p id="feedback"></p>
+      <button id="restart-btn" class="btn">Restart Quiz</button>
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
